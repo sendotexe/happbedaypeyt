@@ -1,0 +1,254 @@
+.top-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: maroon; /* Optional */
+  color: white;
+  flex-wrap: wrap;
+}
+
+.side-img {
+  width: 600;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.top-text {
+  flex: 1;
+  text-align: center;
+  padding: 0 20px;
+  min-width: 200px;
+}
+body {
+  background-image: url('p2.jfif'); /* choose "u7" ffor this bg iamge */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 30px;
+  color: #fff;
+  font-size: 36px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Confetti Canvas */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 9999;
+}
+
+body {
+  background-color: #e0f7ff; /* Light blue background */
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+
+/* Button container */
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Buttons */
+.achievement-btn,
+.memories-btn,
+.message-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  border: none;
+}
+
+.achievement-btn {
+  background-color: #13a7d869;
+  color: #000000c4;
+}
+
+.achievement-btn:hover {
+  background-color: #1241dda1;
+}
+
+.memories-btn {
+  background-color: #ad2aa750;
+  color: white;
+}
+
+.memories-btn:hover {
+  background-color: #b42ad693;
+}
+
+.message-btn {
+  background-color: #c40cba86;
+  color: white;
+}
+
+.message-btn:hover {
+  background-color: #b51bdb;
+}
+
+/* Rolling Credits */
+.credits-wrapper {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+.credits {
+  animation: scroll 60s linear forwards;
+  text-align: center;
+  font-size: 1.4rem;
+  line-height: 2rem;
+  padding-bottom: 100vh;
+  color: #0930b383;
+  text-shadow: 1px 1px 3px black;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateY(100%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Fading animation */
+.fade {
+  animation: fadeEffect 10s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from {opacity: 0.4}
+  to {opacity: 1}
+}
+
+/* Top Container */
+.top-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 140px;
+  background-color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+/* Center Text */
+.top-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.top-container h2 {
+  margin: 0;
+  color: #333;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.top-container p {
+  margin: 5px 0 0;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Side Images */
+.side-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.left-img {
+  margin-right: 10px;
+}
+
+.right-img {
+  margin-left: 10px;
+}
+
+.blue-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+/* Different shades of blue */
+.btn1 { background-color: #1E90FF; } /* Dodger Blue */
+.btn2 { background-color: #0b09a356; } /* Steel Blue */
+.btn3 { background-color: #0290e2; } /* Cadet Blue */
+.btn4 { background-color: #071091af; } /* Cornflower Blue */
+.btn5 { background-color: #1354a89d; } /* Deep Sky Blue */
+
+/* Optional: hover effect */
+.blue-btn:hover {
+  opacity: 0.85;
+}
